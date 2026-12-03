@@ -1,56 +1,56 @@
-# Korayhan Avcu
+<div align="center">
 
-**Software Developer · C# / .NET · Backend**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:0A66C2&height=200&section=header&text=Korayhan%20Avcu&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=.NET%20Full%20Stack%20Developer&descAlignY=58" width="100%" alt="Korayhan Avcu - .NET Full Stack Developer" />
 
-Computer engineer with about 5 years of experience building web applications, REST APIs and admin panels with C#, ASP.NET Core and SQL Server. I currently work on smart home software: C++/XML user interfaces, SIP/WebRTC voice and video calling, Firebase-based data and notifications, and ASP.NET management panels.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=512BD4&center=true&vCenter=true&width=600&lines=C%23+%C2%B7+ASP.NET+Core+%C2%B7+Angular+%C2%B7+SQL+Server;Computer+Engineer+%C2%B7+5%2B+years+in+software;Open+to+new+opportunities" alt="Typing intro" />
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Entity Framework Core](https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-## What I work with
-
-- **Backend (main focus):** C#, ASP.NET Core, ASP.NET MVC, RESTful Web API, Entity Framework Core, ASP.NET Identity, AutoMapper, FluentValidation, localization (TR/EN)
-- **Reporting and charts:** ClosedXML (Excel), QuestPDF (PDF), Chart.js
-- **Testing:** xUnit
-- **Databases:** SQL Server, MongoDB (document modelling, aggregation pipelines, indexes), PostgreSQL, SQLite, Firebase Realtime Database
-- **Real-time communication and device UI:** SIP, WebRTC, C++, XML
-- **Frontend:** HTML5, CSS3, JavaScript, jQuery, Bootstrap
-- **Tools:** Git, GitHub, Visual Studio, VS Code, Postman, Linux
-- **Also explored:** Kotlin / Android, React Native, React
-
-## Experience
-
-- **Audio Elektronik A.S. (2023 – present):** smart home software. C++/XML interfaces, SIP/WebRTC calling, Firebase notifications, C#/ASP.NET admin panels and integrations, and functional testing of indoor and outdoor devices.
-- **Next Station (2021 – 2023):** enterprise CRM web projects for brands such as Akbank, Petrol Ofisi, Domino's and Getir, using HTML, CSS, JavaScript, jQuery, ColdFusion and SQL.
-
-## Projects
-
-Built during the MyAcademy .NET training.
-
-- [**CargoTrack**](https://github.com/KorayhanAvcu/MyAcademy_CargoTrack): cargo management app with role-based authorization and database-driven workflows. `C#` `ASP.NET Core MVC` `EF Core` `SQL Server`
-- [**IdentityMail**](https://github.com/KorayhanAvcu/MyAcademy_IdentityMailProject): authentication, user management, email communication and password recovery. `ASP.NET Identity` `EF Core` `MailKit`
-- [**Travelio – Tour Booking Platform**](https://github.com/KorayhanAvcu/MyAcademy_MongoDbProject): tour listing, filtering and booking with date-based capacity, reviews and ratings, Q&A, favourites and a user profile area.
-  - Admin dashboard with MongoDB aggregation statistics and Chart.js graphs; tour, booking, user and site content management
-  - Embedded documents for tour dates and day-by-day programmes; atomic capacity updates (`$elemMatch` + `$inc`) so concurrent bookings can't overbook
-  - ASP.NET Identity on MongoDB with roles, account lockout and security-stamp validation; CSRF protection on every POST
-  - Full Turkish / English support, including database content
-  - Participant reports exported as Excel and PDF from memory streams
-  - 59 xUnit unit tests
-
-  `ASP.NET Core MVC` `MongoDB` `Identity` `FluentValidation` `AutoMapper` `ClosedXML` `QuestPDF` `Chart.js` `xUnit`
-
-## Currently learning
-
-Full Stack .NET Bootcamp (M&Y): Onion / Clean Architecture, CQRS with MediatR, JWT authentication, SignalR and microservices. Next on my list: Docker, integration testing with Testcontainers and CI/CD with GitHub Actions.
-
-## Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-KorayhanAvcu-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KorayhanAvcu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Korayhan_Avcu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/korayhan-avcu-094bb41ab/)
+![Open to work](https://img.shields.io/badge/Open_to_work-Istanbul_%7C_Remote_%7C_Relocation-2ea44f?style=for-the-badge)
+
+</div>
+
+## 👋 About
+
+Computer engineer (Zonguldak Bülent Ecevit University) with **5+ years** in software, from enterprise web applications to smart home systems. My focus today is **full stack .NET**: REST APIs, layered architectures, admin panels and Angular front ends.
+
+## 🧰 Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,html,css,bootstrap,tailwind,mongodb,postgres,sqlite,firebase,linux,git,github,visualstudio,vscode,postman&perline=10" alt="Tech stack icons" />
+
+</div>
+
+| Area | Tools |
+|---|---|
+| **Backend** | C#, ASP.NET Core MVC & Web API, EF Core, Dapper, Identity, JWT, AutoMapper, Mapster, FluentValidation |
+| **Frontend** | Angular, JavaScript, jQuery, HTML, CSS, Bootstrap, Tailwind CSS |
+| **Data** | SQL Server (stored procedures, indexing), MongoDB, PostgreSQL, SQLite, Firebase |
+| **Quality & reporting** | xUnit, ClosedXML, QuestPDF, Chart.js |
+
+## 🚀 Featured Projects
+
+| Project | Highlights | Stack |
+|---|---|---|
+| 📊 [**SalesPulse**](https://github.com/KorayhanAvcu/SalesPulse) | Admin dashboard over **2M orders**: KPIs, sales analysis, search and paging, 13 stored procedures | `ASP.NET Core` `Dapper` `SQL Server` `Chart.js` |
+| 🎵 [**SoundWave**](https://github.com/KorayhanAvcu/SoundWave) | Music platform where subscription tiers control access through JWT role claims; MVC UI over a REST API | `Web API` `MVC` `JWT` `Identity` |
+| ☕ [**CoffeeShop**](https://github.com/KorayhanAvcu/CoffeeShop) | Full stack cafe website and admin panel with reservations and messaging | `Angular` `Web API` `EF Core` `JWT` |
+| 🧾 [**CafeFlow**](https://github.com/KorayhanAvcu/CafeFlow) | Delivery, pickup and QR table ordering built around 6 design patterns, with tests | `MVC` `Design Patterns` `EF Core` |
+| 📦 [**CargoTrack**](https://github.com/KorayhanAvcu/MyAcademy_CargoTrack) | End-to-end cargo operations: tracking, dynamic pricing, delivery codes, role-based panels | `N-Layer` `EF Core` `SQL Server` `Tailwind` |
+| ✈️ [**Travelio**](https://github.com/KorayhanAvcu/MyAcademy_MongoDbProject) | Tour booking with overbooking-safe capacity updates, TR/EN, Excel/PDF reports | `MVC` `MongoDB` `Identity` `xUnit` |
+| 📧 [**IdentityMail**](https://github.com/KorayhanAvcu/MyAcademy_IdentityMailProject) | Authentication, user management, messaging and password recovery | `Identity` `EF Core` `MailKit` |
+
+## 💼 Experience
+
+**Audio Elektronik A.Ş.** · *2023 – 2026*
+Smart home and automation software on Linux: device interfaces, Wi-Fi and WebRTC integration, SIP calling, Firebase notifications, C++ automations and C#/ASP.NET admin panels.
+
+**Next Station** · Software Development Specialist · *2021 – 2023*
+Developed the company's in-house ERP and provided technical support for live applications. `JavaScript` `jQuery` `ColdFusion` `SQL`
+
+## 🌱 Currently Learning
+
+**M&Y Full Stack .NET program:** Onion / Clean Architecture · CQRS with MediatR · SignalR · Microservices
+**Next up:** Docker · Testcontainers · CI/CD with GitHub Actions
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:0A66C2&height=100&section=footer" width="100%" alt="" />
