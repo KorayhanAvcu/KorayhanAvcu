@@ -42,15 +42,22 @@ Computer engineer (Zonguldak Bülent Ecevit University) with **5+ years** in sof
 
 ## 💼 Experience
 
-**Audio Elektronik A.Ş.** · *2023 – 2026*
-Smart home and automation software on Linux: device interfaces, Wi-Fi and WebRTC integration, SIP calling, Firebase notifications, C++ automations and C#/ASP.NET admin panels.
+### 🏠 Audio Elektronik A.Ş.
+**Jan 2023 – Nov 2026** · Smart home & automation systems
 
-**Next Station** · Software Development Specialist · *2021 – 2023*
-Developed the company's in-house ERP and provided technical support for live applications. `JavaScript` `jQuery` `ColdFusion` `SQL`
+- Developed automation software in a Linux environment with C++
+- Added Wi-Fi connectivity and WebRTC to smart home and automation products
+- Built user interfaces for the smart home project (C++/XML, indoor unit)
+- Worked on SIP calling, Firebase notifications and C#/ASP.NET admin panels
 
-## 🌱 Currently Learning
+`Linux` `C++` `XML` `WebRTC` `SIP` `Firebase` `C#` `ASP.NET`
 
-**M&Y Full Stack .NET program:** Onion / Clean Architecture · CQRS with MediatR · SignalR · Microservices
-**Next up:** Docker · Testcontainers · CI/CD with GitHub Actions
+### 🏢 Next Station
+**Software Development Specialist** · Sep 2021 – Jan 2023
+
+- Developed features for the company's in-house ERP system
+- Provided technical support for live applications and resolved production issues
+
+`JavaScript` `jQuery` `HTML` `CSS` `ColdFusion` `SQL`
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:0A66C2&height=100&section=footer" width="100%" alt="" />
